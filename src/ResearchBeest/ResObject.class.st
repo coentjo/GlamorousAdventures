@@ -152,7 +152,7 @@ ResObject >> gtChildrenFor: aView [
 		column: 'exists' text: [ :path |
 			'X' asRopedText background: (
 				path contextColor)
-		] width: 25 ;
+		] width: 35 ;
 		column: 'path' text: [ :path |
 			path asRopedText 
 		]
